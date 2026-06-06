@@ -1,66 +1,56 @@
-//Input : 45678 % /
-//Output->5
+// // Input : ["h","e","l","l","o"]
+// //Output : "olleh"
 
-// let num = 45678;
-// let count = 0;
+// let str = "hello";
+// let strArr = str.split("")
+// // console.log(strArr);
+// let start = 0;
+// let end = strArr.length -1;
 
-// while (num > 0){
-//     num = Math.floor(num/10);
-//     count++;
+// while(start < end){
+//     let temp = strArr[start];
+//     strArr[start]= strArr[end];
+//     strArr[end]= temp;
+
+//     start++;
+//     end--;
+// }
+// console.log((strArr.join("")));
+
+
+//Input : [1,2,3,4]
+//Input: [4,8,10,20]
+
+// let arr = [4,8,10,20];
+// let largest = -Infinity;
+// let secLargest = -Infinity;
+
+// for(let i = 0; i< arr.length; i++){
+//     if(arr[i]> largest){
+//         secLargest = largest;
+//         largest = arr[i];
+//     } else if(arr[i]> secLargest && arr[i] !== largest){
+//         secLargest = arr[i]
+//     }
+// }
+// if(secLargest === -Infinity){
+//     console.log("No second Larget element");
+// } else {
+//     console.log("2ND largenst", secLargest); 
 // }
 
-// console.log(count);
+//Input : [1,2,2,3,3,4,4,5]
 
+let arr = [1,2,2,3,3,4,4,5];
+// let uniqArr = [...new Set(arr)];
+// console.log(uniqArr);
 
-//Input: 1234
-//Out: 4321
-// lastDigit = num % 10;
-// rev = rev*10 + lastDigit
-// num = num /10
+let uniqArr = [];
 
-// let num = 121;
-// let original = num;
-// let rev = 0;
-
-// while(num > 0){
-//     let lastDigit = num % 10;
-//     rev = rev *10 +lastDigit;
-//     num = Math.floor(num/10);
-// }
-// if( original === rev){
-//     console.log("P");
-// }else{
-//     console.log("NP"); 
-// }
-// // console.log(rev);
-
-//GCD- gREATER common Divior
-// Number: 12 ,18
-// CD: 1,2,3,6
-//GCD:6
-
-//LCM-Least Common Muliplier
-//Muliply of 12: 12,24,36
-//Muliple of 18: 18,36
-//LCM :36
-
-//Euclieran Alogoritm
-// GCD(a,b)=GCD(b,a%b) b= 0 na ho jye
-
-let x = 12;
-let y = 18;
-//GCD lOGIC
-let a = x;
-let b = y;
-while(b !== 0){
-    let rem = a%b;
-    a= b;
-    b = rem;
+for(let i =0; i< arr.length; i++){
+    if(!uniqArr.includes(arr[i])){
+        uniqArr.push(arr[i])
+    }
 }
-// console.log("GCD IS", a);
-let gcd = a;
-let lcm = (x*y)/gcd;
-console.log(lcm);
+console.log(uniqArr);
 
-
-// LCM(A,B)= (A*B)/gcd(a,b)
