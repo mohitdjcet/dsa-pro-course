@@ -52,5 +52,5 @@ for(let i =0; i< arr.length; i++){
         uniqArr.push(arr[i])
     }
 }
-console.log(uniqArr);
+console.log(uniqArr); 
 
