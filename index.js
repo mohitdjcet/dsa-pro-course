@@ -1,48 +1,38 @@
-// //Left Rotate
-// //aRRAY: [1,2,3,4,5] K=2
-// //Output: [3,4,5,1,2]
+// let name= "javascript"
 
-// function reverse(arr,start,end){
-//     while(start < end){
-//         let temp = arr[start];
-//         arr[start]= arr[end];
-//         arr[end]= temp;
+// console.log(name.includes("java"));
 
-//         start++;
-//         end--
+// let a = "Hello";
+// let b = "World"
+
+// console.log(a === b);
+
+// "listen" = "silent"
+
+// function inAnagram(s,t){
+//     s= s.toLowercase().replace(/\s+/g,"");
+//     t= t.toLowercase().replace(/\s+/g,"");
+
+//     if(s.length !== t.length) return false;
+
+//     let freq = {};
+
+//     for( let ch of s){
+//         freq[ch]= (freq[ch] || 0)+1;
 //     }
-//     return arr;
+//     for( let ch of t){
+//         if(!freq[ch]) return false;
+//         freq[ch]--
+//     }
+//     return true
 // }
-// let arr = [1,2,3,4,5]
-// let k = 2
-// k = k % arr.length
-
-// reverse(arr,0,k-1)
-// reverse(arr,k,arr.length-1)
-// reverse(arr,0,arr.length-1)
-// console.log(arr);
+// console.log(inAnagram("listen","silent"));
 
 
-//Right Rotate
-//aRRAY: [1,2,3,4,5] K=2
-//Output: [4,5,1,2,3]
+function isAna(s,t){
+    // s = s.toLowercase().replace(/\s+/g,"");
+    // t = t.toLowercase().replace(/\s+/g,"");
 
-function reverse(arr,start,end){
-    while(start < end){
-        let temp = arr[start];
-        arr[start]= arr[end];
-        arr[end]= temp;
-
-        start++;
-        end--
-    }
-    return arr;
+    return s.split("").sort().join("") === t.split("").sort().join("")
 }
-let arr = [1,2,3,4,5]
-let k = 2
-k = k % arr.length
-
-reverse(arr,0,arr.length-1)
-reverse(arr,0,k-1)
-reverse(arr,k,arr.length-1)
-console.log(arr);
+console.log(isAna("listen","silent"));
